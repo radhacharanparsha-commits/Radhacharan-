@@ -1,0 +1,6 @@
+{
+  "name": "Sadhana Calendar",
+  "description": "A daily tracking calendar themed after Bhagavad Gita & Sri Krishna, guiding your Gym, YouTube journey, and MPC studies with daily inspiring verses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
